@@ -1,0 +1,11 @@
+# Terraform generated files
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Terraform secret files
+*.tfvars
+# Optionally ignore .tfvars files and use environment variables or a secure vault
+# to pass secrets. If you commit .tfvars, ensure they contain no secrets.
